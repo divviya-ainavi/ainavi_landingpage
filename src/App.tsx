@@ -8,11 +8,16 @@ import {
   CheckCircle2,
   Play,
 } from "lucide-react";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import PrivacyPolicy from "./PrivacyPolicy";
+import TermsOfUse from "./TermsOfUse";
 
 function App() {
-  const [showPrivacy, setShowPrivacy] = useState(false);
+  const [currentView, setCurrentView] = useState<'home' | 'privacy' | 'terms'>('home');
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [currentView]);
 
   const scrollToForm = () => {
     const formSection = document.getElementById("contact-form");
@@ -21,8 +26,12 @@ function App() {
     }
   };
 
-  if (showPrivacy) {
-    return <PrivacyPolicy onBack={() => setShowPrivacy(false)} />;
+  if (currentView === 'privacy') {
+    return <PrivacyPolicy onBack={() => setCurrentView('home')} />;
+  }
+
+  if (currentView === 'terms') {
+    return <TermsOfUse onBack={() => setCurrentView('home')} />;
   }
 
   return (
@@ -40,7 +49,10 @@ function App() {
       <Partners />
       <ClosingCTA scrollToForm={scrollToForm} />
       <ContactForm />
-      <Footer onPrivacyClick={() => setShowPrivacy(true)} />
+      <Footer
+        onPrivacyClick={() => setCurrentView('privacy')}
+        onTermsClick={() => setCurrentView('terms')}
+      />
     </div>
   );
 }
@@ -729,7 +741,7 @@ function ContactForm() {
   );
 }
 
-function Footer({ onPrivacyClick }: { onPrivacyClick: () => void }) {
+function Footer({ onPrivacyClick, onTermsClick }: { onPrivacyClick: () => void; onTermsClick: () => void }) {
   return (
     <footer className="py-12 bg-stone-100 border-t border-gray-200">
       <div className="max-w-6xl mx-auto px-6 lg:px-8">
@@ -744,12 +756,12 @@ function Footer({ onPrivacyClick }: { onPrivacyClick: () => void }) {
             >
               Privacy
             </button>
-            <a
-              href="#terms"
+            <button
+              onClick={onTermsClick}
               className="text-gray-600 hover:text-[#8E3BFF] transition-colors"
             >
               Terms
-            </a>
+            </button>
             <a
               href="mailto:info@ainavi.co.uk"
               className="text-gray-600 hover:text-[#8E3BFF] transition-colors"
