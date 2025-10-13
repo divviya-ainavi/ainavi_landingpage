@@ -10,9 +10,16 @@ import {
 } from "lucide-react";
 
 function App() {
+  const scrollToForm = () => {
+    const formSection = document.getElementById('contact-form');
+    if (formSection) {
+      formSection.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <div className="min-h-screen bg-stone-50 text-black">
-      <Hero />
+      <Hero scrollToForm={scrollToForm} />
       <Frustration />
       <ValueProposition />
       <ProblemWeSolve />
@@ -23,13 +30,14 @@ function App() {
       <CaseStudies />
       <ApplyGenius />
       <Partners />
-      <ClosingCTA />
+      <ClosingCTA scrollToForm={scrollToForm} />
+      <ContactForm />
       <Footer />
     </div>
   );
 }
 
-function Hero() {
+function Hero({ scrollToForm }: { scrollToForm: () => void }) {
   return (
     <section
       id="hero"
@@ -48,7 +56,10 @@ function Hero() {
               risk.
             </p>
             <div className="pt-4">
-              <button className="px-8 py-4 bg-slate-700 text-white font-semibold rounded-lg hover:bg-slate-800 transition-all duration-300">
+              <button
+                onClick={scrollToForm}
+                className="px-8 py-4 bg-slate-700 text-white font-semibold rounded-lg hover:bg-slate-800 transition-all duration-300"
+              >
                 Book Your Insights Call
               </button>
             </div>
@@ -604,7 +615,7 @@ function Partners() {
   );
 }
 
-function ClosingCTA() {
+function ClosingCTA({ scrollToForm }: { scrollToForm: () => void }) {
   return (
     <section id="cta" className="py-20 lg:py-32 bg-[#FFEBE7]">
       <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center space-y-8">
@@ -615,9 +626,45 @@ function ClosingCTA() {
           Founder-led. No sales pitch. Just value.
         </p>
         <div className="flex justify-center pt-6">
-          <button className="px-8 py-4 border-2 border-[#8E3BFF] text-[#8E3BFF] font-semibold rounded-lg hover:bg-[#8E3BFF] hover:text-white transition-all duration-300">
+          <button
+            onClick={scrollToForm}
+            className="px-8 py-4 border-2 border-[#8E3BFF] text-[#8E3BFF] font-semibold rounded-lg hover:bg-[#8E3BFF] hover:text-white transition-all duration-300"
+          >
             Book a 30-Minute Insights Call
           </button>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function ContactForm() {
+  return (
+    <section id="contact-form" className="py-20 lg:py-28 bg-white">
+      <div className="max-w-4xl mx-auto px-6 lg:px-8">
+        <div className="text-center mb-12">
+          <h2 className="text-4xl font-bold text-black mb-4">
+            Book Your 30-Minute Insights Call
+          </h2>
+          <p className="text-xl text-gray-700">
+            Let's discuss how we can deliver measurable AI results in 90 days.
+          </p>
+        </div>
+        <div className="bg-stone-50 rounded-xl p-8 shadow-lg">
+          <iframe
+            width="100%"
+            height="800"
+            src="https://sibforms.com/serve/MUIFAEtvYPPLOvZMbv2i1WgxGiBVxvqLlxr9CcteRowS-l_BL4MR-LzB2z3G28_nkzXRz2BfJWXrmvxBNpc3-JYGPw2tUXhLCi0tNNWZu4FU5mEW4IIx_5iE7qtAQQ7R6xE3ITA9sOg9AVDrAQUbAApMnjFeK0NuD3g7IA7MHh4pXlE4cWaXELVJdpmfGIEBOs_VgVsmmwzICaSv"
+            frameBorder="0"
+            scrolling="auto"
+            allowFullScreen
+            style={{
+              display: 'block',
+              marginLeft: 'auto',
+              marginRight: 'auto',
+              maxWidth: '100%',
+            }}
+          />
         </div>
       </div>
     </section>
