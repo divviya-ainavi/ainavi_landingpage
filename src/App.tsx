@@ -297,10 +297,12 @@ function Story() {
             </p>
           </div>
 
-          <div className="relative h-[400px] rounded-2xl overflow-hidden shadow-xl">
-            <div className="w-full h-full bg-gradient-to-br from-[#8E3BFF] to-[#7F95D1] opacity-20 flex items-center justify-center">
-              <Users className="w-40 h-40 text-black opacity-50" />
-            </div>
+          <div className="relative h-[400px] rounded-2xl overflow-hidden border border-gray-200">
+            <img
+              src="/Gemini_Generated_Image_mg3vy0mg3vy0mg3v.png"
+              alt="AI Strategy Development"
+              className="w-full h-full object-cover"
+            />
           </div>
         </div>
       </div>
