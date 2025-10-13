@@ -387,9 +387,15 @@ function CaseStudies() {
 
         <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
           <div className="bg-white rounded-xl overflow-hidden shadow-lg">
-            <div className="relative h-64 bg-gradient-to-br from-[#8E3BFF] to-[#7F95D1] flex items-center justify-center">
-              <Play className="w-16 h-16 text-white opacity-80" />
-              <div className="absolute bottom-4 right-4 bg-white px-3 py-1 rounded text-sm font-semibold text-[#8E3BFF]">
+            <div className="relative h-64">
+              <iframe
+                src="https://player.vimeo.com/video/1115541548?h=0&title=0&byline=0&portrait=0"
+                className="absolute inset-0 w-full h-full"
+                frameBorder="0"
+                allow="autoplay; fullscreen; picture-in-picture"
+                allowFullScreen
+              ></iframe>
+              <div className="absolute bottom-4 right-4 bg-white px-3 py-1 rounded text-sm font-semibold text-[#8E3BFF] z-10">
                 SalesGenius.ai
               </div>
             </div>
