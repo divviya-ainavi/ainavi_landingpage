@@ -40,26 +40,11 @@ function Hero() {
           </div>
 
           <div className="relative lg:h-[500px] rounded-2xl overflow-hidden border border-gray-200">
-            <div className="w-full h-full bg-gradient-to-br from-slate-50 to-slate-100 flex items-center justify-center p-12">
-              <div className="grid grid-cols-2 gap-4 w-full">
-                <div className="bg-white rounded-lg p-6 border border-gray-200">
-                  <div className="text-sm text-gray-500 mb-2">ROI Impact</div>
-                  <div className="text-3xl font-bold text-slate-700">£3B+</div>
-                </div>
-                <div className="bg-white rounded-lg p-6 border border-gray-200">
-                  <div className="text-sm text-gray-500 mb-2">Delivery Time</div>
-                  <div className="text-3xl font-bold text-slate-700">90 Days</div>
-                </div>
-                <div className="bg-white rounded-lg p-6 border border-gray-200">
-                  <div className="text-sm text-gray-500 mb-2">Experience</div>
-                  <div className="text-3xl font-bold text-slate-700">25+ Yrs</div>
-                </div>
-                <div className="bg-white rounded-lg p-6 border border-gray-200">
-                  <div className="text-sm text-gray-500 mb-2">Success Rate</div>
-                  <div className="text-3xl font-bold text-slate-700">100%</div>
-                </div>
-              </div>
-            </div>
+            <img
+              src="/Hero_Image.png"
+              alt="AI Leadership Consultation"
+              className="w-full h-full object-cover"
+            />
           </div>
         </div>
       </div>
