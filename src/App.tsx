@@ -347,8 +347,12 @@ function Founders() {
 
           <div className="border border-gray-200 rounded-xl p-8 hover:border-[#8E3BFF] transition-all duration-300 hover:shadow-xl">
             <div className="space-y-6">
-              <div className="w-32 h-32 mx-auto rounded-full bg-gradient-to-br from-stone-200 to-stone-300 flex items-center justify-center">
-                <span className="text-4xl font-bold text-[#8E3BFF]">AC</span>
+              <div className="w-32 h-32 mx-auto rounded-full overflow-hidden bg-gray-100">
+                <img
+                  src="/Abhishek-4.jpg"
+                  alt="Abhishek Choudhury"
+                  className="w-full h-full object-cover"
+                />
               </div>
               <div className="text-center">
                 <h3 className="text-2xl font-bold text-black mb-2">Abhishek Choudhury</h3>
