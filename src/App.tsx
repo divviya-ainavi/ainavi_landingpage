@@ -556,7 +556,7 @@ function Partners() {
           Technology Partners
         </h2>
         <div className="grid grid-cols-2 md:grid-cols-5 gap-12 items-center mb-12">
-          <div className="flex items-center justify-center h-16">
+          <div className="flex items-center justify-center h-16 relative group">
             <svg
               className="h-12"
               viewBox="0 0 304 182"
@@ -568,8 +568,11 @@ function Partners() {
                 <path d="M287.2 127.7c-4.1-5.3-27.4-2.5-37.8-1.3-3.2.4-3.7-2.4-.8-4.4 18.5-13 48.9-9.3 52.4-4.9s-.9 34.9-18.4 49.5c-2.7 2.2-5.2 1-4-1.9 3.9-9.7 12.7-31.5 8.6-37z" fill="#9ca3af"/>
               </g>
             </svg>
+            <div className="absolute -top-12 left-1/2 -translate-x-1/2 bg-black text-white px-3 py-2 rounded text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none whitespace-nowrap">
+              AWS
+            </div>
           </div>
-          <div className="flex items-center justify-center h-16">
+          <div className="flex items-center justify-center h-16 relative group">
             <svg
               className="h-10"
               viewBox="0 0 96 96"
@@ -580,8 +583,11 @@ function Partners() {
               <path fill="#9ca3af" opacity="0.8" d="M33.338 6.544a4.118 4.118 0 0 0-3.943 2.879L4.252 83.917a4.14 4.14 0 0 0 3.908 5.538h20.787a4.443 4.443 0 0 0 3.41-2.9l5.014-14.777 17.91 16.705a4.237 4.237 0 0 0 2.666.972H81.24L71.024 60.261l-29.781.007L59.47 6.544z"/>
               <path fill="#9ca3af" opacity="0.9" d="M66.595 9.364a4.145 4.145 0 0 0-3.928-2.82H33.648a4.146 4.146 0 0 1 3.928 2.82l25.184 74.62a4.146 4.146 0 0 1-3.928 5.472h29.02a4.146 4.146 0 0 0 3.927-5.472z"/>
             </svg>
+            <div className="absolute -top-12 left-1/2 -translate-x-1/2 bg-black text-white px-3 py-2 rounded text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none whitespace-nowrap">
+              Microsoft Azure
+            </div>
           </div>
-          <div className="flex items-center justify-center h-16">
+          <div className="flex items-center justify-center h-16 relative group">
             <svg
               className="h-10"
               viewBox="0 -25 256 256"
@@ -594,15 +600,24 @@ function Partners() {
                 <path d="M71.8704,61.4255 C31.9394,61.6635 -0.2366,94.2275 0.0014,134.1575 C0.1344,156.4555 10.5484,177.4455 28.2234,191.0385 L60.4714,158.7915 C46.4804,152.4705 40.2634,136.0055 46.5844,122.0155 C52.9044,108.0255 69.3704,101.8085 83.3594,108.1285 C89.5244,110.9135 94.4614,115.8515 97.2464,122.0155 L129.4944,89.7685 C115.7734,71.8315 94.4534,61.3445 71.8704,61.4255" fill="#9ca3af" opacity="0.85"/>
               </g>
             </svg>
+            <div className="absolute -top-12 left-1/2 -translate-x-1/2 bg-black text-white px-3 py-2 rounded text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none whitespace-nowrap">
+              Google Cloud Platform
+            </div>
           </div>
-          <div className="flex items-center justify-center h-16">
+          <div className="flex items-center justify-center h-16 relative group">
             <div className="text-gray-400 font-bold text-3xl tracking-tight">
               OpenAI
             </div>
+            <div className="absolute -top-12 left-1/2 -translate-x-1/2 bg-black text-white px-3 py-2 rounded text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none whitespace-nowrap">
+              OpenAI
+            </div>
           </div>
-          <div className="flex items-center justify-center h-16">
+          <div className="flex items-center justify-center h-16 relative group">
             <div className="text-gray-400 font-semibold text-2xl tracking-wide">
               ANTHROPIC
+            </div>
+            <div className="absolute -top-12 left-1/2 -translate-x-1/2 bg-black text-white px-3 py-2 rounded text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none whitespace-nowrap">
+              Anthropic
             </div>
           </div>
         </div>
