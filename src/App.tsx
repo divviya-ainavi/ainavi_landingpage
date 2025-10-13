@@ -555,46 +555,14 @@ function Partners() {
             </svg>
           </div>
           <div className="flex items-center justify-center h-16">
-            <svg
-              className="h-10 fill-gray-400"
-              viewBox="0 0 96 96"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path d="M86.4 48h-77v-2.2c0-20.4 16.6-37 37-37h2.2c20.4 0 37 16.6 37 37v2.2z" />
-              <path
-                d="M48 86.4V9.6c20.4 0 37 16.6 37 37v2.2c0 20.4-16.6 37-37 37z"
-                opacity="0.8"
-              />
-              <path
-                d="M48 86.4c-20.4 0-37-16.6-37-37v-2.2h74.2v2.2c0 20.4-16.6 37-37 37z"
-                opacity="0.6"
-              />
-            </svg>
+            <div className="text-gray-400 font-semibold text-2xl tracking-wide">
+              AZURE
+            </div>
           </div>
           <div className="flex items-center justify-center h-16">
-            <svg
-              className="h-10 fill-gray-400"
-              viewBox="0 0 256 256"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path d="M57.5 124.5l22.9-22.9 22.9 22.9-22.9 22.9z" />
-              <path
-                d="M80.4 147.4l22.9-22.9 22.9 22.9-22.9 22.9z"
-                opacity="0.9"
-              />
-              <path
-                d="M103.3 170.3l22.9-22.9 22.9 22.9-22.9 22.9z"
-                opacity="0.8"
-              />
-              <path
-                d="M126.2 147.4l22.9-22.9 22.9 22.9-22.9 22.9z"
-                opacity="0.7"
-              />
-              <path
-                d="M149.1 124.5l22.9-22.9 22.9 22.9-22.9 22.9z"
-                opacity="0.6"
-              />
-            </svg>
+            <div className="text-gray-400 font-semibold text-2xl tracking-wide">
+              GCP
+            </div>
           </div>
           <div className="flex items-center justify-center h-16">
             <div className="text-gray-400 font-bold text-3xl tracking-tight">
