@@ -431,8 +431,12 @@ function ApplyGenius() {
 
         <div className="max-w-3xl mx-auto">
           <div className="bg-stone-50 rounded-xl overflow-hidden shadow-lg">
-            <div className="relative h-64 bg-gradient-to-br from-[#FF82A9] to-[#FFC0BE] flex items-center justify-center">
-              <Play className="w-16 h-16 text-white opacity-80" />
+            <div className="relative h-64">
+              <img
+                src="/jmiHtnnF39R2iiY7FcsA4626qtg (1).avif"
+                alt="ApplyGenius.ai Platform"
+                className="w-full h-full object-cover"
+              />
               <div className="absolute bottom-4 right-4 bg-white px-3 py-1 rounded text-sm font-semibold text-[#8E3BFF]">
                 ApplyGenius.ai
               </div>
