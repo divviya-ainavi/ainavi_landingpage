@@ -463,15 +463,37 @@ function ApplyGenius() {
 
 function Partners() {
   return (
-    <section id="partners" className="py-20 lg:py-28 bg-white">
+    <section id="partners" className="py-20 lg:py-28 bg-stone-50">
       <div className="max-w-6xl mx-auto px-6 lg:px-8 text-center">
-        <h2 className="text-3xl font-bold text-black mb-8">Technology Partners</h2>
-        <div className="grid grid-cols-2 md:grid-cols-5 gap-8 items-center mb-8">
-          <div className="text-gray-500 font-bold text-2xl">AWS</div>
-          <div className="text-gray-500 font-bold text-2xl">Azure</div>
-          <div className="text-gray-500 font-bold text-2xl">GCP</div>
-          <div className="text-gray-500 font-bold text-2xl">OpenAI</div>
-          <div className="text-gray-500 font-bold text-2xl">Anthropic</div>
+        <h2 className="text-3xl font-bold text-black mb-12">Technology Partners</h2>
+        <div className="grid grid-cols-2 md:grid-cols-5 gap-12 items-center mb-12">
+          <div className="flex items-center justify-center h-16">
+            <svg className="h-10 fill-gray-400" viewBox="0 0 304 182" xmlns="http://www.w3.org/2000/svg">
+              <path d="M86.4 66.4c0 3.7.4 6.7 1.1 8.9.8 2.3 1.8 4.6 3.2 6.7.5.8.7 1.6.7 2.3 0 1-.6 2-1.9 3l-6.3 4.2c-.9.6-1.8.9-2.6.9-1 0-2-.5-3-1.4-1.4-1.5-2.6-3.1-3.6-4.7-1-1.7-2-3.6-3.1-5.9-7.8 9.2-17.6 13.8-29.4 13.8-8.4 0-15.1-2.4-20-7.2s-7.4-11.2-7.4-19.2c0-8.5 3-15.4 9.1-20.6s14.2-7.8 24.5-7.8c3.4 0 6.9.3 10.6.8 3.7.5 7.5 1.3 11.5 2.2v-7.3c0-7.6-1.6-12.9-4.7-16-3.2-3.1-8.6-4.6-16.3-4.6-3.5 0-7.1.4-10.8 1.3s-7.3 2-10.8 3.4c-1.6.7-2.8 1.1-3.5 1.3s-1.2.3-1.6.3c-1.4 0-2.1-1-2.1-3.1v-4.9c0-1.6.2-2.8.7-3.5s1.4-1.4 2.8-2.1c3.5-1.8 7.7-3.3 12.6-4.5 4.9-1.3 10.1-1.9 15.6-1.9 11.9 0 20.6 2.7 26.2 8.1 5.5 5.4 8.3 13.6 8.3 24.6v32.4zm-40.6 15.2c3.3 0 6.7-.6 10.3-1.8s6.8-3.4 9.5-6.4c1.6-1.9 2.8-4 3.4-6.4s1-5.3 1-8.7v-4.2c-2.9-.7-6-1.3-9.2-1.7s-6.3-.6-9.4-.6c-6.7 0-11.6 1.3-14.9 4s-4.9 6.5-4.9 11.5c0 4.7 1.2 8.2 3.7 10.6 2.4 2.5 5.9 3.7 10.5 3.7zm80.3 10.8c-1.8 0-3-.3-3.8-1-.8-.6-1.5-2-2.1-3.9L96.7 10.2c-.6-2-.9-3.3-.9-4 0-1.6.8-2.5 2.4-2.5h9.8c1.9 0 3.2.3 3.9 1 .8.6 1.4 2 2 3.9l16.8 66.2 15.6-66.2c.5-2 1.1-3.3 1.9-3.9s2.2-1 4-1h8c1.9 0 3.2.3 4 1 .8.6 1.5 2 1.9 3.9l15.8 67.1 17.3-67.1c.6-2 1.3-3.3 2-3.9.8-.6 2.1-1 3.9-1h9.3c1.6 0 2.5.8 2.5 2.5 0 .5-.1 1-.2 1.6-.1.6-.3 1.4-.7 2.5l-24.1 77.3c-.6 2-1.3 3.3-2.1 3.9s-2.1 1-3.8 1h-8.6c-1.9 0-3.2-.3-4-1s-1.5-2-1.9-4L156 23l-15.4 64.4c-.5 2-1.1 3.3-1.9 4s-2.2 1-4 1h-8.6zm128.5 2.7c-5.2 0-10.4-.6-15.4-1.8s-8.9-2.5-11.5-4c-1.6-.9-2.7-1.9-3.1-2.8s-.6-1.9-.6-2.8v-5.1c0-2.1.8-3.1 2.3-3.1.6 0 1.2.1 1.8.3s1.5.6 2.5 1c3.4 1.5 7.1 2.7 11 3.5 4 .8 7.9 1.2 11.9 1.2 6.3 0 11.2-1.1 14.6-3.3s5.2-5.4 5.2-9.5c0-2.8-.9-5.1-2.7-7s-5.2-3.6-10.1-5.2l-14.5-4.5c-7.3-2.3-12.7-5.7-16-10.2-3.3-4.4-5-9.3-5-14.5 0-4.2.9-7.9 2.7-11.1s4.2-6 7.2-8.2c3-2.3 6.4-4 10.4-5.2s8.2-1.7 12.6-1.7c2.2 0 4.5.1 6.7.4 2.3.3 4.4.7 6.5 1.1 2 .5 3.9 1 5.7 1.6s3.2 1.2 4.2 1.8c1.4.8 2.4 1.6 3 2.5s.9 2 .9 3.3v4.7c0 2.1-.8 3.2-2.3 3.2-.8 0-2.1-.4-3.8-1.2-5.7-2.6-12.1-3.9-19.2-3.9-5.7 0-10.2.9-13.3 2.8s-4.7 4.8-4.7 8.9c0 2.8 1 5.2 3 7.1s5.7 3.8 11 5.5l14.2 4.5c7.2 2.3 12.4 5.5 15.5 9.6s4.6 8.8 4.6 14c0 4.3-.9 8.2-2.6 11.6-1.8 3.4-4.2 6.4-7.3 8.8-3.1 2.5-6.8 4.3-11.1 5.6-4.5 1.4-9.2 2.1-14.3 2.1z"/>
+            </svg>
+          </div>
+          <div className="flex items-center justify-center h-16">
+            <svg className="h-10 fill-gray-400" viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
+              <path d="M86.4 48h-77v-2.2c0-20.4 16.6-37 37-37h2.2c20.4 0 37 16.6 37 37v2.2z"/>
+              <path d="M48 86.4V9.6c20.4 0 37 16.6 37 37v2.2c0 20.4-16.6 37-37 37z" opacity="0.8"/>
+              <path d="M48 86.4c-20.4 0-37-16.6-37-37v-2.2h74.2v2.2c0 20.4-16.6 37-37 37z" opacity="0.6"/>
+            </svg>
+          </div>
+          <div className="flex items-center justify-center h-16">
+            <svg className="h-10 fill-gray-400" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+              <path d="M57.5 124.5l22.9-22.9 22.9 22.9-22.9 22.9z"/>
+              <path d="M80.4 147.4l22.9-22.9 22.9 22.9-22.9 22.9z" opacity="0.9"/>
+              <path d="M103.3 170.3l22.9-22.9 22.9 22.9-22.9 22.9z" opacity="0.8"/>
+              <path d="M126.2 147.4l22.9-22.9 22.9 22.9-22.9 22.9z" opacity="0.7"/>
+              <path d="M149.1 124.5l22.9-22.9 22.9 22.9-22.9 22.9z" opacity="0.6"/>
+            </svg>
+          </div>
+          <div className="flex items-center justify-center h-16">
+            <div className="text-gray-400 font-bold text-3xl tracking-tight">OpenAI</div>
+          </div>
+          <div className="flex items-center justify-center h-16">
+            <div className="text-gray-400 font-semibold text-2xl tracking-wide">ANTHROPIC</div>
+          </div>
         </div>
         <p className="text-lg text-gray-700">
           We design AI solutions that fit your stack — secure, compliant, board-ready.
