@@ -341,7 +341,6 @@ function Founders() {
                   <p className="text-black font-semibold italic">
                     "I simplify AI so leaders can move fast with confidence."
                   </p>
-                  <p className="text-sm text-gray-600 mt-2">— Haja Deen</p>
                 </div>
               </div>
             </div>
@@ -368,7 +367,6 @@ function Founders() {
                   <p className="text-black font-semibold italic">
                     "AI should serve business results — not the other way around."
                   </p>
-                  <p className="text-sm text-gray-600 mt-2">— Abhishek Choudhury</p>
                 </div>
               </div>
             </div>
