@@ -12,6 +12,7 @@ function App() {
       <Story />
       <Founders />
       <CaseStudies />
+      <ApplyGenius />
       <Partners />
       <ClosingCTA />
       <Footer />
@@ -385,7 +386,7 @@ function CaseStudies() {
           <p className="text-xl text-gray-700 mt-4">Real results. Real speed. Real impact.</p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
+        <div className="max-w-3xl mx-auto">
           <div className="bg-white rounded-xl overflow-hidden shadow-lg">
             <div className="relative h-64">
               <iframe
@@ -413,8 +414,23 @@ function CaseStudies() {
               </button>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+  );
+}
 
-          <div className="bg-white rounded-xl overflow-hidden shadow-lg">
+function ApplyGenius() {
+  return (
+    <section id="applygenius" className="py-20 lg:py-28 bg-white">
+      <div className="max-w-6xl mx-auto px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl font-bold text-black">ApplyGenius.ai</h2>
+          <p className="text-xl text-gray-700 mt-4">AI-Powered Hiring. Simplified.</p>
+        </div>
+
+        <div className="max-w-3xl mx-auto">
+          <div className="bg-stone-50 rounded-xl overflow-hidden shadow-lg">
             <div className="relative h-64 bg-gradient-to-br from-[#FF82A9] to-[#FFC0BE] flex items-center justify-center">
               <Play className="w-16 h-16 text-white opacity-80" />
               <div className="absolute bottom-4 right-4 bg-white px-3 py-1 rounded text-sm font-semibold text-[#8E3BFF]">
@@ -422,7 +438,7 @@ function CaseStudies() {
               </div>
             </div>
             <div className="p-8 space-y-4">
-              <h3 className="text-2xl font-bold text-black">ApplyGenius.ai Case Study</h3>
+              <h3 className="text-2xl font-bold text-black">Transforming Talent Acquisition</h3>
               <p className="text-gray-700 leading-relaxed">
                 AI-powered talent matching platform that helps SMBs hire faster and smarter.
               </p>
@@ -431,7 +447,7 @@ function CaseStudies() {
               </p>
               <button className="flex items-center gap-2 text-[#7F95D1] hover:text-[#8E3BFF] font-semibold transition-colors">
                 <Play className="w-5 h-5" />
-                Watch the 2-Minute Case Study
+                Learn More About ApplyGenius
               </button>
             </div>
           </div>
