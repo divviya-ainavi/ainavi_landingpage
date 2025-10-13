@@ -8,14 +8,22 @@ import {
   CheckCircle2,
   Play,
 } from "lucide-react";
+import { useState } from "react";
+import PrivacyPolicy from "./PrivacyPolicy";
 
 function App() {
+  const [showPrivacy, setShowPrivacy] = useState(false);
+
   const scrollToForm = () => {
     const formSection = document.getElementById("contact-form");
     if (formSection) {
       formSection.scrollIntoView({ behavior: "smooth" });
     }
   };
+
+  if (showPrivacy) {
+    return <PrivacyPolicy onBack={() => setShowPrivacy(false)} />;
+  }
 
   return (
     <div className="min-h-screen bg-stone-50 text-black">
@@ -32,7 +40,7 @@ function App() {
       <Partners />
       <ClosingCTA scrollToForm={scrollToForm} />
       <ContactForm />
-      <Footer />
+      <Footer onPrivacyClick={() => setShowPrivacy(true)} />
     </div>
   );
 }
@@ -721,7 +729,7 @@ function ContactForm() {
   );
 }
 
-function Footer() {
+function Footer({ onPrivacyClick }: { onPrivacyClick: () => void }) {
   return (
     <footer className="py-12 bg-stone-100 border-t border-gray-200">
       <div className="max-w-6xl mx-auto px-6 lg:px-8">
@@ -730,12 +738,12 @@ function Footer() {
             © AI Navi — Business-First AI. Zero Fluff. All Outcomes.
           </div>
           <div className="flex gap-6 text-sm">
-            <a
-              href="#privacy"
+            <button
+              onClick={onPrivacyClick}
               className="text-gray-600 hover:text-[#8E3BFF] transition-colors"
             >
               Privacy
-            </a>
+            </button>
             <a
               href="#terms"
               className="text-gray-600 hover:text-[#8E3BFF] transition-colors"
