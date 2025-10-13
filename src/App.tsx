@@ -471,10 +471,7 @@ function ClosingCTA() {
         <p className="text-xl text-gray-700">
           Founder-led. No sales pitch. Just value.
         </p>
-        <div className="flex flex-col sm:flex-row gap-4 justify-center pt-6">
-          <button className="px-8 py-4 bg-[#8E3BFF] text-white font-semibold rounded-lg hover:bg-[#FF82A9] transition-all duration-300 shadow-lg hover:shadow-xl">
-            Get Your AI Launchpad Playbook
-          </button>
+        <div className="flex justify-center pt-6">
           <button className="px-8 py-4 border-2 border-[#8E3BFF] text-[#8E3BFF] font-semibold rounded-lg hover:bg-[#8E3BFF] hover:text-white transition-all duration-300">
             Book a 30-Minute Insights Call
           </button>
