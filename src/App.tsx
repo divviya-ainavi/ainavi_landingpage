@@ -13,7 +13,9 @@ import PrivacyPolicy from "./PrivacyPolicy";
 import TermsOfUse from "./TermsOfUse";
 
 function App() {
-  const [currentView, setCurrentView] = useState<'home' | 'privacy' | 'terms'>('home');
+  const [currentView, setCurrentView] = useState<"home" | "privacy" | "terms">(
+    "home"
+  );
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -26,12 +28,12 @@ function App() {
     }
   };
 
-  if (currentView === 'privacy') {
-    return <PrivacyPolicy onBack={() => setCurrentView('home')} />;
+  if (currentView === "privacy") {
+    return <PrivacyPolicy onBack={() => setCurrentView("home")} />;
   }
 
-  if (currentView === 'terms') {
-    return <TermsOfUse onBack={() => setCurrentView('home')} />;
+  if (currentView === "terms") {
+    return <TermsOfUse onBack={() => setCurrentView("home")} />;
   }
 
   return (
@@ -50,8 +52,8 @@ function App() {
       <ClosingCTA scrollToForm={scrollToForm} />
       <ContactForm />
       <Footer
-        onPrivacyClick={() => setCurrentView('privacy')}
-        onTermsClick={() => setCurrentView('terms')}
+        onPrivacyClick={() => setCurrentView("privacy")}
+        onTermsClick={() => setCurrentView("terms")}
       />
     </div>
   );
@@ -306,20 +308,26 @@ function Credibility() {
           <div className="grid md:grid-cols-3 gap-6 py-8">
             <div className="bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow p-6 flex items-center justify-center">
               <p className="text-center text-base leading-relaxed">
-                <span className="text-3xl font-bold text-[#8E3BFF]">£3B+</span>{' '}
-                <span className="text-gray-700">revenue enterprises transformed</span>
+                {/* <span className="text-3xl font-bold text-[#8E3BFF]">£3B+</span>{' '} */}
+                <span className="text-gray-700">
+                  £3B+ revenue enterprises transformed
+                </span>
               </p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow p-6 flex items-center justify-center">
               <p className="text-center text-base leading-relaxed">
-                <span className="text-3xl font-bold text-[#8E3BFF]">Ex-Deloitte</span>{' '}
-                <span className="text-gray-700">| Ex-CTO | Tech Nation Talent</span>
+                {/* <span className="text-3xl font-bold text-[#8E3BFF]">Ex-Deloitte</span>{' '} */}
+                <span className="text-gray-700">
+                  Ex-Deloitte| Ex-CTO | Tech Nation Talent
+                </span>
               </p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow p-6 flex items-center justify-center">
               <p className="text-center text-base leading-relaxed">
-                <span className="text-3xl font-bold text-[#8E3BFF]">Proven</span>{' '}
-                <span className="text-gray-700">impact across CPG, PE-backed, and industrial businesses</span>
+                {/* <span className="text-3xl font-bold text-[#8E3BFF]">Proven</span>{' '} */}
+                <span className="text-gray-700">
+                  Proven impact across CPG, PE-backed, and industrial businesses
+                </span>
               </p>
             </div>
           </div>
@@ -739,7 +747,13 @@ function ContactForm() {
   );
 }
 
-function Footer({ onPrivacyClick, onTermsClick }: { onPrivacyClick: () => void; onTermsClick: () => void }) {
+function Footer({
+  onPrivacyClick,
+  onTermsClick,
+}: {
+  onPrivacyClick: () => void;
+  onTermsClick: () => void;
+}) {
   return (
     <footer className="py-12 bg-stone-100 border-t border-gray-200">
       <div className="max-w-6xl mx-auto px-6 lg:px-8">
