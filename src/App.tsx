@@ -307,7 +307,7 @@ function Credibility() {
             <div className="space-y-2 flex flex-col items-center">
               <div className="text-5xl font-bold text-[#8E3BFF]">£3B+</div>
               <p className="text-gray-700 text-center">
-                Transformations delivered in 90 days
+                revenue enterprises transformed
               </p>
             </div>
             <div className="space-y-2 flex flex-col items-center">
@@ -315,13 +315,13 @@ function Credibility() {
                 Ex-Deloitte
               </div>
               <p className="text-gray-700 text-center">
-                Ex-CPG | Tech Nation Exceptional Talent
+                Ex-CTO | Tech Nation Talent
               </p>
             </div>
             <div className="space-y-2 flex flex-col items-center">
               <div className="text-5xl font-bold text-[#8E3BFF]">Proven</div>
               <p className="text-gray-700 text-center">
-                CPG, Energy, Manufacturing, Property
+                impact across CPG, PE-backed, and industrial businesses
               </p>
             </div>
           </div>
