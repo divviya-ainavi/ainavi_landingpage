@@ -7,6 +7,9 @@ import {
   Users,
   CheckCircle2,
   Play,
+  DollarSign,
+  Briefcase,
+  BadgeCheck,
 } from "lucide-react";
 import { useState, useEffect } from "react";
 import PrivacyPolicy from "./PrivacyPolicy";
@@ -306,25 +309,25 @@ function Credibility() {
           </h2>
 
           <div className="grid md:grid-cols-3 gap-6 py-8">
-            <div className="bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow p-6 flex items-center justify-center">
+            <div className="bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow p-6 flex items-center justify-center gap-3">
+              <DollarSign className="w-8 h-8 text-[#8E3BFF] flex-shrink-0" />
               <p className="text-center text-base leading-relaxed">
-                {/* <span className="text-3xl font-bold text-[#8E3BFF]">£3B+</span>{' '} */}
                 <span className="text-gray-700">
                   £3B+ revenue enterprises transformed
                 </span>
               </p>
             </div>
-            <div className="bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow p-6 flex items-center justify-center">
+            <div className="bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow p-6 flex items-center justify-center gap-3">
+              <Briefcase className="w-8 h-8 text-[#8E3BFF] flex-shrink-0" />
               <p className="text-center text-base leading-relaxed">
-                {/* <span className="text-3xl font-bold text-[#8E3BFF]">Ex-Deloitte</span>{' '} */}
                 <span className="text-gray-700">
                   Ex-Deloitte| Ex-CTO | Tech Nation Talent
                 </span>
               </p>
             </div>
-            <div className="bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow p-6 flex items-center justify-center">
+            <div className="bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow p-6 flex items-center justify-center gap-3">
+              <BadgeCheck className="w-8 h-8 text-[#8E3BFF] flex-shrink-0" />
               <p className="text-center text-base leading-relaxed">
-                {/* <span className="text-3xl font-bold text-[#8E3BFF]">Proven</span>{' '} */}
                 <span className="text-gray-700">
                   Proven impact across CPG, PE-backed, and industrial businesses
                 </span>
