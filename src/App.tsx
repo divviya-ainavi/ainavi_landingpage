@@ -329,7 +329,7 @@ function Credibility() {
               <BadgeCheck className="w-8 h-8 text-[#8E3BFF] flex-shrink-0" />
               <p className="text-center text-base leading-relaxed">
                 <span className="text-gray-700">
-                  Proven impact across CPG, PE-backed, and industrial businesses
+                  Proven impact across CPG, Manufacturing and Services
                 </span>
               </p>
             </div>
