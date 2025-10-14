@@ -304,24 +304,19 @@ function Credibility() {
           </h2>
 
           <div className="grid md:grid-cols-3 gap-8 py-8">
-            <div className="space-y-2 flex flex-col items-center">
-              <div className="text-5xl font-bold text-[#8E3BFF]">£3B+</div>
+            <div className="flex flex-col items-center">
               <p className="text-gray-700 text-center">
-                revenue enterprises transformed
+                <span className="text-3xl font-bold text-[#8E3BFF]">£3B+</span> revenue enterprises transformed
               </p>
             </div>
-            <div className="space-y-2 flex flex-col items-center">
-              <div className="text-5xl font-bold text-[#8E3BFF]">
-                Ex-Deloitte
-              </div>
+            <div className="flex flex-col items-center">
               <p className="text-gray-700 text-center">
-                Ex-CTO | Tech Nation Talent
+                <span className="text-3xl font-bold text-[#8E3BFF]">Ex-Deloitte</span> | Ex-CTO | Tech Nation Talent
               </p>
             </div>
-            <div className="space-y-2 flex flex-col items-center">
-              <div className="text-5xl font-bold text-[#8E3BFF]">Proven</div>
+            <div className="flex flex-col items-center">
               <p className="text-gray-700 text-center">
-                impact across CPG, PE-backed, and industrial businesses
+                <span className="text-3xl font-bold text-[#8E3BFF]">Proven</span> impact across CPG, PE-backed, and industrial businesses
               </p>
             </div>
           </div>
