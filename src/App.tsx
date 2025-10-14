@@ -303,23 +303,20 @@ function Credibility() {
             Trusted by Leaders Under Pressure
           </h2>
 
-          <div className="grid md:grid-cols-3 gap-12 py-8">
-            <div className="flex flex-col items-center justify-center px-4">
-              <p className="text-gray-600 text-center text-lg leading-relaxed">
-                <span className="text-5xl font-bold text-[#8E3BFF] block mb-3">£3B+</span>
-                <span className="text-gray-700">revenue enterprises transformed</span>
+          <div className="grid md:grid-cols-3 gap-8 py-8">
+            <div className="flex flex-col items-center">
+              <p className="text-gray-700 text-center">
+                <span className="text-3xl font-bold text-[#8E3BFF]">£3B+</span> revenue enterprises transformed
               </p>
             </div>
-            <div className="flex flex-col items-center justify-center px-4">
-              <p className="text-gray-600 text-center text-lg leading-relaxed">
-                <span className="text-4xl font-bold text-[#8E3BFF] block mb-3">Ex-Deloitte</span>
-                <span className="text-gray-700">Ex-CTO | Tech Nation Talent</span>
+            <div className="flex flex-col items-center">
+              <p className="text-gray-700 text-center">
+                <span className="text-3xl font-bold text-[#8E3BFF]">Ex-Deloitte</span> | Ex-CTO | Tech Nation Talent
               </p>
             </div>
-            <div className="flex flex-col items-center justify-center px-4">
-              <p className="text-gray-600 text-center text-lg leading-relaxed">
-                <span className="text-5xl font-bold text-[#8E3BFF] block mb-3">Proven</span>
-                <span className="text-gray-700">impact across CPG, PE-backed, and industrial businesses</span>
+            <div className="flex flex-col items-center">
+              <p className="text-gray-700 text-center">
+                <span className="text-3xl font-bold text-[#8E3BFF]">Proven</span> impact across CPG, PE-backed, and industrial businesses
               </p>
             </div>
           </div>
